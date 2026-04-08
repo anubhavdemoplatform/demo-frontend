@@ -1,0 +1,19 @@
+# AI review configuration for demo-frontend
+# Consumed by ci-platform reusable workflows.
+
+severity_threshold: medium
+
+skip_dirs:
+  - node_modules
+  - dist
+  - build
+  - .git
+
+extra_focus_areas:
+  - XSS vulnerabilities
+  - unsafe innerHTML usage
+  - sensitive data in client code
+  - dependency security
+
+maintainers:
+  - AnubhavLakra10
